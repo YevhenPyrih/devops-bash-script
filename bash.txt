@@ -1,0 +1,6 @@
+cat << 'EOF' > find_bash_users.sh
+
+grep '/bin/bash' /etc/passwd | cut -d: -f1
+EOF
+
+chmod +x find_bash_users.sh
